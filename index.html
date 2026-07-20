@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jahir Ahamed S | AI & ML Engineer Portfolio</title>
+    <meta name="description" content="Portfolio of Jahir Ahamed S, B.Tech AI & ML fresher. Expert in RAG, Gemini API, ChromaDB, NLP, and Predictive Analytics. View projects and chat with Jahir-AI.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome / Custom styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Ambient Background Glows -->
+    <div class="blob-glow blob-1"></div>
+    <div class="blob-glow blob-2"></div>
+    <div class="blob-glow blob-3"></div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <header class="navbar glass-effect">
+        <div class="nav-container">
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#terminal" class="nav-link">Playroom</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggleBtn" aria-label="Toggle Theme">
+                    <!-- Sun Icon (visible in dark mode) -->
+                    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                    </svg>
+                    <!-- Moon Icon (visible in light mode) -->
+                    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+                    </svg>
+                </button>
+
+                <button class="mobile-toggle" id="mobileToggleBtn" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- HERO SECTION -->
+        <section id="home" class="section hero-section">
+            <div class="container hero-container">
+                <div class="hero-info">
+                    <div class="badge-glow">Ready to Innovate</div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Jahir Ahamed S</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I build <span class="typewriter" id="typewriter"></span><span class="cursor-blink">|</span>
+                    </h2>
+                    <p class="hero-desc">
+                        An AI & ML Engineer with a solid technical grounding and an analytical mindset. Specialized in Retrieval-Augmented Generation (RAG) systems, NLP, and Predictive Analytics. Let's push the boundaries of intelligence.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Explore My Work</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </a>
+                        <a href="#terminal" class="btn btn-secondary">
+                            <span>Ask Jahir-AI</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-graphics">
+                    <div class="tech-orb-container">
+                        <div class="glow-ring glow-ring-1"></div>
+                        <div class="glow-ring glow-ring-2"></div>
+                        <div class="glow-ring glow-ring-3"></div>
+                        <div class="tech-orb">
+                            <svg viewBox="0 0 100 100" class="network-svg">
+                                <circle cx="50" cy="50" r="10" class="node central-node"></circle>
+                                <circle cx="20" cy="30" r="6" class="node"></circle>
+                                <circle cx="80" cy="30" r="6" class="node"></circle>
+                                <circle cx="25" cy="70" r="6" class="node"></circle>
+                                <circle cx="75" cy="70" r="6" class="node"></circle>
+                                
+                                <line x1="50" y1="50" x2="20" y2="30" class="edge"></line>
+                                <line x1="50" y1="50" x2="80" y2="30" class="edge"></line>
+                                <line x1="50" y1="50" x2="25" y2="70" class="edge"></line>
+                                <line x1="50" y1="50" x2="75" y2="70" class="edge"></line>
+                                <line x1="20" y1="30" x2="80" y2="30" class="edge-outer"></line>
+                                <line x1="80" y1="30" x2="75" y2="70" class="edge-outer"></line>
+                                <line x1="75" y1="70" x2="25" y2="70" class="edge-outer"></line>
+                                <line x1="25" y1="70" x2="20" y2="30" class="edge-outer"></line>
+                            </svg>
+                            <div class="orb-content">
+                                <span class="orb-stat">8.15</span>
+                                <span class="orb-label">B.Tech CGPA</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Floating Tech Icons -->
+                        <div class="floating-badge badge-py" title="Python"><span class="badge-icon">🐍</span><span>Python</span></div>
+                        <div class="floating-badge badge-ml" title="Machine Learning"><span class="badge-icon">🤖</span><span>ML</span></div>
+                        <div class="floating-badge badge-rag" title="Retrieval-Augmented Generation"><span class="badge-icon">🔍</span><span>RAG</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll Down">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                    <span class="arrows">
+                        <span></span>
+                        <span></span>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Personal Dossier</span>
+                    <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                    <div class="underline"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-card glass-card">
+                        <div class="card-glow"></div>
+                        <h3 class="card-title">Professional Summary</h3>
+                        <p class="about-text">
+                            I am a passionate AI & ML graduate (class of 2026) from Chennai, Tamil Nadu. With a clear, analytical mindset, I design and construct computational systems capable of parsing complex datasets and generating high-accuracy insights. 
+                        </p>
+                        <p class="about-text">
+                            From creating custom Multimodal RAG pipelines to training predictive neural architectures, I enjoy finding structure in chaotic data. I thrive on rapid adaptation, continuously learning new algorithms and frameworks to address real-world optimization challenges.
+                        </p>
+                        <div class="personal-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Location</span>
+                                <span class="detail-val">Chennai, Tamil Nadu, India</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Email</span>
+                                <span class="detail-val"><a href="mailto:jahirahameds04@gmail.com">jahirahameds04@gmail.com</a></span>
+                            </div>
+
+                            <div class="detail-item">
+                                <span class="detail-label">Status</span>
+                                <span class="detail-val status-active">Available for Roles</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-timeline glass-card">
+                        <div class="card-glow"></div>
+                        <h3 class="card-title">Education Timeline</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-header">
+                                    <span class="timeline-date">2022 - 2026</span>
+                                    <h4>B.Tech in Artificial Intelligence & Machine Learning</h4>
+                                </div>
+                                <p class="timeline-inst">Panimalar Engineering College, Chennai</p>
+                                <div class="timeline-metric">CGPA: 8.15 / 10</div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-header">
+                                    <span class="timeline-date">2022</span>
+                                    <h4>Class XII – HSC (State Board)</h4>
+                                </div>
+                                <p class="timeline-inst">BHEL Matriculation Hr. Sec. School, Ranipet</p>
+                                <div class="timeline-metric">Percentage: 81%</div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-header">
+                                    <span class="timeline-date">2020</span>
+                                    <h4>Class X – SSLC</h4>
+                                </div>
+                                <p class="timeline-inst">RSK Higher Secondary School, Tamil Nadu</p>
+                                <div class="timeline-metric">Percentage: 54%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Capabilities</span>
+                    <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+                    <div class="underline"></div>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Column 1: Languages -->
+                    <div class="skill-category-card glass-card">
+                        <div class="category-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                        </div>
+                        <h3>Programming Languages</h3>
+                        <div class="skill-list">
+                            <div class="skill-node">
+                                <div class="skill-info">
+                                    <span>Python (Pandas, NumPy, scraping)</span>
+                                    <span class="skill-percentage">95%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 95%"></div></div>
+                            </div>
+                            <div class="skill-node">
+                                <div class="skill-info">
+                                    <span>Java (Core & OOP Concepts)</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 80%"></div></div>
+                            </div>
+                            <div class="skill-node">
+                                <div class="skill-info">
+                                    <span>SQL / Database Queries</span>
+                                    <span class="skill-percentage">75%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 75%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: ML & Stats -->
+                    <div class="skill-category-card glass-card">
+                        <div class="category-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                        </div>
+                        <h3>ML & Statistics</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Supervised Learning</span>
+                            <span class="skill-tag">Linear & Logistic Regression</span>
+                            <span class="skill-tag">SVM (Support Vector Machines)</span>
+                            <span class="skill-tag">Unsupervised (K-Means Clustering)</span>
+                            <span class="skill-tag">Dimensionality Reduction (PCA)</span>
+                            <span class="skill-tag">Decision Trees & Random Forests</span>
+                            <span class="skill-tag">Feature Engineering</span>
+                            <span class="skill-tag">Statistical Testing</span>
+                        </div>
+                    </div>
+
+                    <!-- Column 3: Tools & Libraries -->
+                    <div class="skill-category-card glass-card">
+                        <div class="category-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+                        </div>
+                        <h3>Tools & Libraries</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag tool-tag">Scikit-Learn</span>
+                            <span class="skill-tag tool-tag">NLTK (Natural Language Toolkit)</span>
+                            <span class="skill-tag tool-tag">ChromaDB (Vector DB)</span>
+                            <span class="skill-tag tool-tag">Flask (Web Framework)</span>
+                            <span class="skill-tag tool-tag">Streamlit (Data UI)</span>
+                            <span class="skill-tag tool-tag">Matplotlib & Seaborn</span>
+                            <span class="skill-tag tool-tag">Jupyter / VS Code</span>
+                            <span class="skill-tag tool-tag">Git & GitHub</span>
+                        </div>
+                    </div>
+
+                    <!-- Column 4: Other / Key Paradigms -->
+                    <div class="skill-category-card glass-card">
+                        <div class="category-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                        </div>
+                        <h3>Advanced Architectures</h3>
+                        <div class="skill-list">
+                            <div class="skill-node">
+                                <div class="skill-info">
+                                    <span>Retrieval-Augmented Generation (RAG)</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 90%"></div></div>
+                            </div>
+                            <div class="skill-node">
+                                <div class="skill-info">
+                                    <span>API Integration (Gemini, CLIP, OpenAI)</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
+                            </div>
+                            <div class="skill-node">
+                                <div class="skill-info">
+                                    <span>Multimodal Architectures</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 80%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Select Creations</span>
+                    <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card" data-project-id="interio">
+                        <div class="project-year">2026</div>
+                        <div class="project-header">
+                            <h3>InterioDesign Recommendation System</h3>
+                            <p class="project-subtitle">Gemini API, RAG, NLP, Computer Vision</p>
+                        </div>
+                        <div class="project-content">
+                            <p class="project-brief">
+                                Created an AI-based interior design suggestion platform leveraging RAG to generate tailored style recommendations from room images.
+                            </p>
+                            <div class="project-metrics">
+                                <div class="metric-box">
+                                    <span class="metric-val">-35%</span>
+                                    <span class="metric-lbl">Retrieval Latency</span>
+                                </div>
+                                <div class="metric-box">
+                                    <span class="metric-val">70%</span>
+                                    <span class="metric-lbl">Satisfaction Rate</span>
+                                </div>
+                            </div>
+                            <div class="project-tags">
+                                <span>CLIP</span>
+                                <span>ChromaDB</span>
+                                <span>Gemini API</span>
+                                <span>Multimodal RAG</span>
+                            </div>
+                        </div>
+                        <div class="project-footer" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+                            <button class="btn-text open-modal-btn">
+                                <span>Inspect Architecture</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                            </button>
+                            <a href="https://interior-design-swart.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-text live-demo-btn">
+                                <span>Live Demo</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card" data-project-id="legal">
+                        <div class="project-year">2025</div>
+                        <div class="project-header">
+                            <h3>Legal AI Assistant</h3>
+                            <p class="project-subtitle">Python, ChromaDB, Gemini API</p>
+                        </div>
+                        <div class="project-content">
+                            <p class="project-brief">
+                                Constructed an AI assistant capable of interpreting crime scene narratives and mapping them to appropriate IPC sections through retrieval-augmented reasoning.
+                            </p>
+                            <div class="project-metrics">
+                                <div class="metric-box">
+                                    <span class="metric-val">79.2%</span>
+                                    <span class="metric-lbl">Model Accuracy</span>
+                                </div>
+                                <div class="metric-box">
+                                    <span class="metric-val">0.90</span>
+                                    <span class="metric-lbl">Mean Reciprocal Rank</span>
+                                </div>
+                            </div>
+                            <div class="project-tags">
+                                <span>Semantic Search</span>
+                                <span>ChromaDB</span>
+                                <span>IPC Mapping</span>
+                                <span>Evaluation (1,877+ cases)</span>
+                            </div>
+                        </div>
+                        <div class="project-footer" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+                            <button class="btn-text open-modal-btn">
+                                <span>Inspect Architecture</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                            </button>
+                            <a href="https://github.com/sjahirahamed/Legal-AI-Assistant" target="_blank" rel="noopener noreferrer" class="btn-text github-link-btn">
+                                <span>GitHub</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card" data-project-id="diet">
+                        <div class="project-year">2025</div>
+                        <div class="project-header">
+                            <h3>AI Diet Chart Generator</h3>
+                            <p class="project-subtitle">Python, Streamlit, Gemini API</p>
+                        </div>
+                        <div class="project-content">
+                            <p class="project-brief">
+                                Formulated an AI-driven nutritional recommendation engine using Gemini, featuring developer analytics and feedback capture dashboards.
+                            </p>
+                            <div class="project-metrics">
+                                <div class="metric-box">
+                                    <span class="metric-val">91%</span>
+                                    <span class="metric-lbl">Validated Accuracy</span>
+                                </div>
+                                <div class="metric-box">
+                                    <span class="metric-val">47+</span>
+                                    <span class="metric-lbl">Assessed Diet Plans</span>
+                                </div>
+                            </div>
+                            <div class="project-tags">
+                                <span>Streamlit</span>
+                                <span>Gemini API</span>
+                                <span>Performance Dashboards</span>
+                                <span>Analytics API</span>
+                            </div>
+                        </div>
+                        <div class="project-footer" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+                            <button class="btn-text open-modal-btn">
+                                <span>Inspect Architecture</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                            </button>
+                            <a href="https://github.com/sjahirahamed/AI_DIET_CHART" target="_blank" rel="noopener noreferrer" class="btn-text github-link-btn">
+                                <span>GitHub</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card glass-card" data-project-id="student">
+                        <div class="project-year">2024</div>
+                        <div class="project-header">
+                            <h3>Student Performance Indicator</h3>
+                            <p class="project-subtitle">Python, ML, Flask</p>
+                        </div>
+                        <div class="project-content">
+                            <p class="project-brief">
+                                Predictive learning system evaluating study behavior, attendance, previous grades, and assignment trends to forecast academic performance.
+                            </p>
+                            <div class="project-metrics">
+                                <div class="metric-box">
+                                    <span class="metric-val">0.739</span>
+                                    <span class="metric-lbl">R² score</span>
+                                </div>
+                                <div class="metric-box">
+                                    <span class="metric-val">4.97</span>
+                                    <span class="metric-lbl">RMSE value</span>
+                                </div>
+                            </div>
+                            <div class="project-tags">
+                                <span>Flask</span>
+                                <span>Scikit-Learn</span>
+                                <span>Regression Models</span>
+                                <span>Feature Engineering</span>
+                            </div>
+                        </div>
+                        <div class="project-footer" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+                            <button class="btn-text open-modal-btn">
+                                <span>Inspect Architecture</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                            </button>
+                            <a href="https://github.com/sjahirahamed/Student-Performance-Indicator" target="_blank" rel="noopener noreferrer" class="btn-text github-link-btn">
+                                <span>GitHub</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INTERACTIVE PLAYROOM (MOCK AI TERMINAL) -->
+        <section id="terminal" class="section terminal-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Interactive Playground</span>
+                    <h2 class="section-title">Query Jahir<span class="gradient-text">.AI</span></h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="terminal-wrapper glass-card">
+                    <div class="terminal-header">
+                        <div class="terminal-buttons">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="terminal-title">jahir-ai-agent.sh (bash)</div>
+                        <div class="terminal-network">STATUS: ONLINE</div>
+                    </div>
+                    <div class="terminal-body" id="terminalBody">
+                        <p class="terminal-welcome">Initializing Jahir-AI Kernel... [OK]</p>
+                        <p class="terminal-welcome">Loading resume database & embedding matrix... [OK]</p>
+                        <p class="terminal-welcome">Type <span class="terminal-highlight">help</span> or click buttons below for quick prompts.</p>
+                        <br>
+                        <div class="terminal-output" id="terminalOutput"></div>
+                        <div class="terminal-input-line">
+                            <span class="prompt-symbol">jahir-ai@agent:~$</span>
+                            <input type="text" id="terminalInput" placeholder="Ask about projects, education, skills, or certifications..." autocomplete="off" autofocus>
+                        </div>
+                    </div>
+                    <div class="terminal-quick-buttons">
+                        <button class="quick-btn" data-cmd="/projects">📁 Projects</button>
+                        <button class="quick-btn" data-cmd="/skills">⚡ Skills</button>
+                        <button class="quick-btn" data-cmd="/education">🎓 Education</button>
+                        <button class="quick-btn" data-cmd="/contact">📞 Contact</button>
+                        <button class="quick-btn" data-cmd="clear">🧹 Clear</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CERTIFICATIONS SECTION -->
+        <section id="certifications" class="section cert-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Milestones</span>
+                    <h2 class="section-title">Professional <span class="gradient-text">Certifications</span></h2>
+                    <div class="underline"></div>
+                </div>
+                
+                <div class="certs-grid">
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        </div>
+                        <span class="cert-date">Jul 2024 – Jun 2025</span>
+                        <h3>Machine Learning, NLP, MLOps Bootcamp</h3>
+                        <p class="cert-provider">Udemy Certification</p>
+                        <p class="cert-desc">Rigorous training in advanced Machine Learning modeling, Natural Language Processing pipelines, vector representations, and operationalizing ML models (MLOps).</p>
+                    </div>
+
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        </div>
+                        <span class="cert-date">Jan 2024 – Jul 2024</span>
+                        <h3>Python Pro Bootcamp</h3>
+                        <p class="cert-provider">Udemy Certification</p>
+                        <p class="cert-desc">Comprehensive training in Python development, object-oriented concepts, web scraping, data structures, automation pipelines, and core computer science fundamentals.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Let's Connect</span>
+                    <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info-card glass-card">
+                        <div class="card-glow"></div>
+                        <h3>Get In Touch</h3>
+                        <p class="contact-desc">
+                            Feel free to reach out to me for project collaborations, job opportunities, or research conversations. I am active and open to discussing interesting AI/ML ideas.
+                        </p>
+                        
+                        <div class="contact-details">
+                            <a href="mailto:jahirahameds04@gmail.com" class="contact-detail-item">
+                                <div class="detail-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </div>
+                                <div class="detail-content">
+                                    <span class="title">Email</span>
+                                    <span class="value">jahirahameds04@gmail.com</span>
+                                </div>
+                            </a>
+
+
+
+                            <div class="contact-detail-item">
+                                <div class="detail-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <div class="detail-content">
+                                    <span class="title">Location</span>
+                                    <span class="value">Chennai, Tamil Nadu, India</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="https://www.linkedin.com/in/jahirahameds/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            </a>
+                            <a href="https://github.com/sjahirahamed" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="footer-copy">&copy; 2026 Jahir Ahamed S. All Rights Reserved.</p>
+            <p class="footer-design">Designed & Built with <span class="heart">❤️</span> for Intelligent Systems</p>
+        </div>
+    </footer>
+
+    <!-- DETAILED PROJECT MODAL CONTAINER -->
+    <div class="modal-overlay" id="projectModal" aria-hidden="true" role="dialog">
+        <div class="modal-content glass-card">
+            <button class="modal-close" id="modalCloseBtn" aria-label="Close modal">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+            <div class="modal-body-content" id="modalBodyContent">
+                <!-- Content is dynamically inserted via script.js -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Script file -->
+    <script src="script.js"></script>
+</body>
+</html>
